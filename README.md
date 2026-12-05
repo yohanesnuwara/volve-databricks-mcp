@@ -1,7 +1,15 @@
 # volve-databricks-mcp
 MCP for Volve field dataset in Databricks
 
-Navigating data in the databricks can be daunting. Now, you can connect this MCP to your favorite code assistant and you can navigate the Volve data through it. You need to have access to Databricks Volve in the first place, create an API token, then you can use this MCP
+Navigating data in the databricks can be daunting. Even Databricks have Genie but it is slow to navigate files and it does not have native tools to work with geoscience data. Now, you can connect this MCP to your favorite code assistant and you can navigate the Volve data through it. See below how FASTTT⚡it is. 
+
+Ask: *Is there any DLIS file in Volve?*
+
+**This inhouse MCP is 18.9x faster⚡ than Genie**
+
+<video src="assets/comparison-inhouse-mcp-and-genie-databricks.mp4" controls width="100%"></video>
+
+You need to have access to Databricks Volve in the first place, create an API token, then you can use this MCP
 
 It works with any MCP client (Claude Code, GitHub Copilot in VS Code, Claude Desktop, ...) and
 lets the assistant:
