@@ -9,10 +9,11 @@ Ask: *Is there any DLIS file in Volve?*
 
 <video src="assets/comparison-inhouse-mcp-and-genie-databricks.mp4" controls width="100%"></video>
 
-You need to have access to Databricks Volve in the first place, create an API token, then you can use this MCP
+You need to have access to Databricks Volve in the first place, create an API token, then you can use this MCP. It works with any MCP client (Claude Code, GitHub Copilot in VS Code, Claude Desktop).
 
-It works with any MCP client (Claude Code, GitHub Copilot in VS Code, Claude Desktop, ...) and
-lets the assistant:
+> Don't worry about me accessing to your data or workflow. I don't own the API key, you just need to create Databricks API key that serve this Volve dataset. This means information never goes through me. Only between you and Volve Databricks. ☺️
+
+## Ask anything
 
 - **answer "where is X?" and "what do I need for Y?"** from a curated, verified catalog of the
   dataset (reservoir models, well reports, tops, trajectories, PVT, seismic, production, ...),
