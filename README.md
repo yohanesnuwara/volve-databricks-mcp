@@ -7,7 +7,11 @@ Ask: *Is there any DLIS file in Volve?*
 
 **This inhouse MCP is 18.9x faster⚡ than Genie**
 
-<video src="assets/comparison-inhouse-mcp-and-genie-databricks.mp4" controls width="100%"></video>
+
+
+https://github.com/user-attachments/assets/0f8f8077-c32d-4a38-856d-42da237dbaf0
+
+
 
 You need to have access to Databricks Volve in the first place, create an API token, then you can use this MCP. It works with any MCP client (Claude Code, GitHub Copilot in VS Code, Claude Desktop).
 
