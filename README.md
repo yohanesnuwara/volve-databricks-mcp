@@ -31,7 +31,11 @@ You need to have access to Databricks Volve in the first place, create an API to
 
 ## Example: Visualizing static model from GRDECL file while Volve stays online
 
-https://github.com/user-attachments/assets/7f9520c5-32f9-40a1-a603-756b6181183b
+
+
+https://github.com/user-attachments/assets/10f0adfb-6e20-4850-8d17-d7d0e9d20a35
+
+
 
 ## Example questions
 
