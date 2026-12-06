@@ -29,6 +29,10 @@ You need to have access to Databricks Volve in the first place, create an API to
   SEG-Y is read with HTTP range requests, so a 1.3 GB cube can be inspected (headers, extent,
   any trace by inline/crossline) by fetching a few KB to MB.
 
+## Example: Visualizing static model from GRDECL file while Volve stays online
+
+https://github.com/user-attachments/assets/7f9520c5-32f9-40a1-a603-756b6181183b
+
 ## Example questions
 
 - *Where can I find the reservoir models?* / *Where are the well reports for F-11 A?*
